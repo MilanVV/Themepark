@@ -1,0 +1,14 @@
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/bin/Debug/net10.0/Themepark
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/bin/Debug/net10.0/Themepark.deps.json
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/bin/Debug/net10.0/Themepark.runtimeconfig.json
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/bin/Debug/net10.0/Themepark.dll
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/bin/Debug/net10.0/Themepark.pdb
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.GeneratedMSBuildEditorConfig.editorconfig
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.AssemblyInfoInputs.cache
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.AssemblyInfo.cs
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.csproj.CoreCompileInputs.cache
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.dll
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/refint/Themepark.dll
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.pdb
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/Themepark.genruntimeconfig.cache
+/Users/milanvanvaerenbergh/RiderProjects/Themepark/Themepark/obj/Debug/net10.0/ref/Themepark.dll
