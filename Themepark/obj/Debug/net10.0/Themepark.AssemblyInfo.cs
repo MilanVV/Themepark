@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Themepark")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0500f057dd0c1f9a154d75b6144e3e1ec3459650")]
 [assembly: System.Reflection.AssemblyProductAttribute("Themepark")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Themepark")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
